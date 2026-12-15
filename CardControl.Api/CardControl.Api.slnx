@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../card-platform-stub/CardPlatformStub.csproj" />
+  <Project Path="../mock-identity-provider/MockIdentityProvider.csproj" />
+  <Project Path="../tokenisation-stub/TokenisationStub.csproj" />
+  <Project Path="CardControl.Api.Tests/CardControl.Api.Tests.csproj" />
+  <Project Path="CardControl.Api/CardControl.Api.csproj" />
+</Solution>
